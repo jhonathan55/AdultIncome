@@ -1,0 +1,7 @@
+.env
+data/
+output/
+*.pyc
+__pycache__/
+*.pkl
+*.pyd
